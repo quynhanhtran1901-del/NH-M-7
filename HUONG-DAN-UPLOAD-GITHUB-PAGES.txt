@@ -1,0 +1,16 @@
+TLEE JEWELRY - GITHUB PAGES FIX
+
+1. Giải nén file ZIP này trên máy tính.
+2. Mở repository NH-M-7 trên GitHub.
+3. Chọn Add file > Upload files.
+4. Kéo toàn bộ NỘI DUNG bên trong thư mục TLEE-JEWELRY-GITHUB-PAGES-FIXED vào vùng upload (không kéo nguyên thư mục bọc ngoài).
+5. Giữ nguyên cấu trúc các thư mục assets, đặc biệt assets/css, assets/js và các thư mục con trong assets/images.
+6. Commit changes.
+7. Chờ GitHub Pages deploy xong, sau đó mở:
+   https://quynhanhtran1901-del.github.io/NH-M-7/
+
+Lưu ý:
+- Các ảnh top-level đã được đặt thêm ở thư mục gốc để tương thích với ảnh bạn đã upload trực tiếp lên GitHub.
+- Các ảnh logo được gọi theo tên thực tế "Thương Hiệu 1.png".
+- Không đổi tên file ảnh; GitHub Pages phân biệt chữ hoa/chữ thường.
+- Đây là website tĩnh. Không cần chạy npm install để GitHub Pages hiển thị.
